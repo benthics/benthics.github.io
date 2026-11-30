@@ -9,9 +9,9 @@ date: 2026-11-01
   
 **Tuesday March 16th** - Morning plenary followed by organized oral sessions, lunch provided on campus, early evening poster session  
   
-**Wednesday Marth 18th** - Morning plenary followed by organized oral sessions, lunch provided on campus, free night with optional night out trivia night  
+**Wednesday Marth 17th** - Morning plenary followed by organized oral sessions, lunch provided on campus, free night with optional night out trivia night  
   
-**Thursday March 19th** - Morning plenary and organized oral sessions, lunch provided on campus, evening banquet, results of silent auction for student travel
+**Thursday March 18th** - Morning plenary and organized oral sessions, lunch provided on campus, evening banquet, results of silent auction for student travel
 
 
 ## Address of the BEM Conference Venue

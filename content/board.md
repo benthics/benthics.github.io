@@ -33,6 +33,7 @@ Contact: [deic@benthics.org](mailto:deic@benthics.org)
 | Brittney Mitchell -  PhD Student, Duke University  | Co-Chair |
 | Tamar Goulet -  Professor, University of Mississippi  | Member Professional Rank |
 | Torrance (Torrie) Hanley -  Assistant Professor, Sacred Heart University | Member Professional Rank |
+| Reneisha Sweet - PhD Student, Jackson State University | Member, Early Career| 
 
 <br><br>
 

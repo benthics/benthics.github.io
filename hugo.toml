@@ -116,7 +116,7 @@ title = "Benthic Ecology Meeting"
 
   [[menu.main]]
     name = "Constitution"
-    url = "/BEM_Constitution_March_2024.pdf"
+    url = "/bem_constitution_march_2024.pdf"
     parent = "society"
     weight = 1
 

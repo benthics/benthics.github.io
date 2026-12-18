@@ -1,4 +1,4 @@
-baseURL = "https://benthics.github.io/"
+baseURL = "https://benthics.org/"
 locale = "en-us"
 title = "Benthic Ecology Meeting"
 
@@ -27,7 +27,6 @@ title = "Benthic Ecology Meeting"
   [[menu.main]]
     name = "Mailing List"
     url = "https://lists.benthics.org/mailman3/lists/bem-list.lists.benthics.org/"
-#    url = "https://benthics.org/mailman/listinfo/bem-list_benthics.org"
     weight = 1
 
   [[menu.main]]
@@ -41,41 +40,44 @@ title = "Benthic Ecology Meeting"
      weight = 3
     identifier = "meeting2027"
 
-  # [[menu.main]]
-  #   name = "Registration"
-  #   url = "/meeting-2027/registration/"
-  #   parent = "meeting2027"
-  #   weight = 1
+   [[menu.main]]
+     name = "Registration"
+     url = "/meeting-2027/registration/"
+     parent = "meeting2027"
+     weight = 1
+
+   [[menu.main]]
+     name = "Abstract Submissions"
+     url = "/meeting-2027/abstracts/"
+     parent = "meeting2027"
+     weight = 1
+
 
    [[menu.main]]
      name = "Organizing Committee"
      url = "/meeting-2027/committee/"
      parent = "meeting2027"
-     weight = 1
+     weight = 3
 
    [[menu.main]]
      name = "Schedule"
      url = "/meeting-2027/schedule/"
      parent = "meeting2027"
-     weight = 1
+     weight = 2
 
    [[menu.main]]
      name = "Sponsorship"
      url = "/meeting-2027/sponsorship/"
      parent = "meeting2027"
-     weight = 1
+     weight = 2
 
   # [[menu.main]]
-  #   name = "Optional Programs"
-  #   url = "/meeting-2027/fieldtrips/"
+  #   name = "Workshops"
+  #   url = "/meeting-2027/workshops/"
   #   parent = "meeting2027"
   #   weight = 2
 
-  # [[menu.main]]
-  #   name = "Abstract Submissions"
-  #   url = "/meeting-2027/abstracts/"
-  #   parent = "meeting2027"
-  #   weight = 3
+
 
    [[menu.main]]
      name = "Travel & Accommodations"
@@ -102,11 +104,11 @@ title = "Benthic Ecology Meeting"
   #   parent = "meeting2027"
   #   weight = 7
 
-  # [[menu.main]]
-  #   name = "FAQs"
-  #   url = "/meeting-2027/faq/"
-  #   parent = "meeting2027"
-  #   weight = 7
+   [[menu.main]]
+     name = "FAQs"
+     url = "/meeting-2027/faq/"
+     parent = "meeting2027"
+     weight = 7
 
   [[menu.main]]
     name = "Society Info"

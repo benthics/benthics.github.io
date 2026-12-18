@@ -23,3 +23,18 @@
 @media (max-width: 768px) {
   .cols { grid-template-columns: 1fr; }
 }
+
+.content-box {
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 25px 0;
+  background-color: #f8f9fa;
+}
+
+/* Images inside the box */
+.content-box img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}

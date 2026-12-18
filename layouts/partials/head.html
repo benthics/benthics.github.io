@@ -35,3 +35,8 @@
 
 <!-- Modernizr -->
 <script src="{{ "js/modernizr.js" | relURL }}"></script>
+
+{{ $customCSS := resources.Get "css/custom.css" }}
+{{ if $customCSS }}
+  <link rel="stylesheet" href="{{ $customCSS.RelPermalink }}">
+{{ end }}

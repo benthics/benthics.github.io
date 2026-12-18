@@ -50,7 +50,7 @@ title = "Benthic Ecology Meeting"
      name = "Abstract Submissions"
      url = "/meeting-2027/abstracts/"
      parent = "meeting2027"
-     weight = 1
+     weight = 2
 
 
    [[menu.main]]

@@ -25,7 +25,7 @@ All presenters must register for the conference before they can submit an abstra
 ![Abstract Submission Screenshot](/images/Pic_SubmitAbstract.png)
 </div>
 
-If you don't see the email within 24 hours, check your spam folder before contacting [bem2027@vims.edu](mailto:bem2027@benthics.org).
+If you don't see the email within 24 hours, check your spam folder before contacting [bem2027@benthics.org](mailto:bem2027@benthics.org).
 
 
 ### Session Topics

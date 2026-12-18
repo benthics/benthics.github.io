@@ -71,11 +71,11 @@ title = "Benthic Ecology Meeting"
      parent = "meeting2027"
      weight = 2
 
-  # [[menu.main]]
-  #   name = "Workshops"
-  #   url = "/meeting-2027/workshops/"
-  #   parent = "meeting2027"
-  #   weight = 2
+   [[menu.main]]
+     name = "Workshops"
+     url = "/meeting-2027/workshops/"
+     parent = "meeting2027"
+     weight = 2
 
 
 

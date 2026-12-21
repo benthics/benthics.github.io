@@ -98,3 +98,23 @@ Understanding species–habitat relationships is fundamental to ecology because 
 This session will explore temperate corals as a key component of coastal and benthic ecosystems. Specifically, we invite presentations that investigate the physiology, ecology, genetics, microbial ecology, and symbiosis involved in temperate corals. The aims of the session are to increase our knowledge and interest in temperate corals, to enhance research and scientific communication efforts around these unique organisms, to develop collaborations and partnerships across institutions and disciplines, and to explore the use of temperate corals as useful experimental systems. This session is co-organized by Randi Rotjan, Koty Sharp, and Sean Grace, who are the cohosts of the semi-annual Temperate Coral Research Conference.  
 
 *Convener*: Randi Rotjan, Koty Sharp, and Sean Grace
+
+#### Tracking Individuals Through Space and Time: Advancing Statistical Models for Spatial Benthic Ecology
+
+Benthic ecologists collect data that follow the same individuals through space and time. Examples include acoustically tagged fishes and crustaceans, mark–recapture of mobile invertebrates, and repeated photogrammetric surveys of sessile corals, sponges, and bivalves. These data can address questions about movement, habitat use, growth, survival, and spatial interactions among neighbors that single-time surveys cannot resolve. They also present statistical challenges: repeated measures on the same individuals, spatial dependence among neighbors, imperfect detection, and irregular sampling intervals.  
+
+This special session brings together researchers who develop and apply statistical models for spatially explicit, individual-based data, in benthic systems. We invite talks on:  
+
+• spatial point pattern analysis and stochastic geometry, marked and spatio-temporal patterns  
+
+• movement models, such as state-space models, hidden Markov models, and step-selection functions  
+
+• spatial capture–recapture  
+
+• spatially explicit demographic and individual-based models  
+
+• integration of remote sensing and imagery-derived data into these frameworks  
+
+We welcome both methodological advances and empirical applications from coral reefs, kelp forests, salt marshes, seagrass beds, soft sediments, and the deep sea. The session aims to connect researchers working on these models across habitats and taxa.  
+
+*Convener*: James J. Herlan

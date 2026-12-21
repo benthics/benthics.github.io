@@ -108,9 +108,9 @@ slides:
 
 ### Embedded third-party widgets
 These are preserved as raw HTML in Markdown content:
-- **Whova agenda** — `content/meeting-2026/agenda.md`
-- **Google Maps iframe** — `content/meeting-2026/travel.md`
-- **Oxford Abstracts** links — `content/meeting-2026/program.md`
+- **Meeting agenda** — `content/meeting-2027/agenda.md`
+- **Google Maps iframe** — `content/meeting-2027/travel.md`
+- **Oxford Abstracts** links — `content/meeting-2027/program.md`
 - **PayPal donate button** — `layouts/partials/header.html`
 
 ### Images
@@ -145,4 +145,4 @@ pages:
   only:
     - main
 ```
-# benthics.github.io
+# benthics.org

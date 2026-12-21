@@ -52,6 +52,12 @@ title = "Benthic Ecology Meeting"
      parent = "meeting2027"
      weight = 2
 
+   [[menu.main]]
+     name = "Student Travel Award"
+     url = "/meeting-2027/student_award/"
+     parent = "meeting2027"
+     weight = 2 
+
 
    [[menu.main]]
      name = "Organizing Committee"
@@ -72,7 +78,7 @@ title = "Benthic Ecology Meeting"
      weight = 2
 
    [[menu.main]]
-     name = "Workshops"
+     name = "Workshops & More"
      url = "/meeting-2027/workshops/"
      parent = "meeting2027"
      weight = 2

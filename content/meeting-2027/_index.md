@@ -1,6 +1,6 @@
 ---
 title: "Benthic Ecology Meeting Society"
-date: 2026-01-01
+date: 2026-12-01
 description: "The Benthic Ecology Meeting Society — annual meeting for marine benthic ecologists."
 slides:
   - image: "/images/collage/eyeballs.png" 
@@ -34,18 +34,20 @@ subheading_shadow: #"2px 2px 4px rgba(0,0,0,0.6)"
 ### Schedule
 
 #### Monday, March 15, 2027
-- Optional fieldtrips and workshops
+- Optional workshops and field trips
 - Welcome reception in the evening, 6pm–8pm
 
 #### Tuesday, March 16, 2027
-- Presidential Plenary Session
+- Plenary: Essential Ocean Variables
 - Concurrent sessions with oral presentations
 
 #### Wednesday, March 17, 2027
+- Plenary: Marine Urban Ecology
 - Concurrent sessions with oral presentations
 - Poster session, 6pm–8pm
 
 #### Thursday, March 18, 2027
+- DEIC Plenary
 - Concurrent sessions with oral presentations
 - Banquet TBA!
 
@@ -60,7 +62,7 @@ Everyone must register for the conference, regardless of whether they are submit
 
 ### Accommodations
 
-The official hotel for BEM 2027 is the Doubletree by Hilton Bayside. Room blocks are available at the Doubletree hotel currently. For more information, see the [Travel and Accommodations](/meeting-2027/travel/) page. 
+The official hotel for BEM 2027 is the Doubletree by Hilton Bayside and the Hotel Cambria in Andrews Square. Room blocks are available at the Doubletree hotel currently. For more information, see the [Travel and Accommodations](/meeting-2027/travel/) page. 
 
 <!--
 

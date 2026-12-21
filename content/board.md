@@ -24,20 +24,19 @@ Contact: [bem-board@benthics.org](mailto:bem-board@benthics.org)
 <br><br>
 
 
-## DEI Committee
+## <a name="dei"></a>DEI Committee
 Contact: [deic@benthics.org](mailto:deic@benthics.org)  
 
 | **Name** | **Position** |
 |------|----------|
 | Michael Robinson -  Associate Professor, Barry University | Chairperson |
 | Brittney Mitchell -  PhD Student, Duke University  | Co-Chair |
-| Tamar Goulet -  Professor, University of Mississippi  | Member, Professional Rank |
 | Torrance (Torrie) Hanley -  Assistant Professor, Sacred Heart University | Member Professional Rank |
 | Reneisha Sweet - PhD Student, Jackson State University | Member, Early Career| 
 
 <br><br>
 
-## Student Committee
+## <a name="students"></a>Student Committee
 Contact: [students@benthics.org](mailto:students@benthics.org)  
 
 | **Name** | **Position**|

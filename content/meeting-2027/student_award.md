@@ -11,5 +11,5 @@ Applications will close on February 13th, 2027, and applicants will be notified 
 
 The application is linked below. We look forward to hearing from you!
 
-<u> [APPLY HERE](https://docs.google.com/forms/d/1sw2cSu9D9FHwCXabDXHKUYtFI-fqh-KWgSoe2IIaIbk/edit) </u>
+<u> [APPLY HERE](https://docs.google.com/forms/d/e/1FAIpQLScLhFDgkyuGBZIF1_wo3OM2TtNWTe__dX-2Tjz5ESI0wa7jrw/viewform) </u>
 -

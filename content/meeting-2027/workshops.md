@@ -47,7 +47,7 @@ This four hour workshop will include a lecture on relevant anatomy and taxonomic
 ---
 
 ### Workshop: Storytelling to Enhance Science Communication
-**Monday March 15th, 2pm – 4pm**
+**Monday March 15th, 10am - 12pm**
 
 
 Have you ever been telling a relative about your science experiment and their eyes glaze over? As STEM students and professionals, we are taught to remain unbiased when we talk about science, focusing on the “facts”, our data, and the key conclusions. This practice inhibits our ability to connect with nonscientists and makes our science hard for others to understand. In this workshop, you will learn how personal storytelling prompts understanding and retention of information as well as increasing engagement. This two-hour workshop will examine passages from successful scientist-authors, identifying the creative writing techniques they used to tell entertaining and educational science-themed stories. Then we will apply those techniques in guided exercises to create characters and identify plots in your STEM work. You will leave this workshop armed with knowledge and skills to tell your science stories effectively both on and off social media. This lesson comes from Kimberly Heiman's upcoming book ""The Scientist in the Story: Making Science Matter Through Personal Storytelling," forthcoming from the University of California Press (11/2027). 
@@ -73,7 +73,7 @@ Seaweeds are a diverse and important group of benthic organisms with wide morpho
 
 ### Workshop: From Biodiversity Records to Biogeographic Ranges: A Hands-on Workshop with EcoCleanR
 
-**Monday March 15th, 1pm - 5pm**
+**Monday March 15th, 10am - 2pm**
 
 
 Publicly available biodiversity databases provide valuable opportunities for ecological and biogeographic research, yet data quality remains a major challenge. This hands-on workshop introduces EcoCleanR, an R package designed to integrate and clean biodiversity occurrence data and characterize species' geographic ranges and environmental niches. Participants will learn to identify potentially erroneous records, evaluate data quality, estimate species range limits, and visualize spatial and environmental distributions. Through practical exercises using real-world biodiversity datasets, the workshop will demonstrate how reproducible data-cleaning workflows can support ecological, biogeographic, and conservation research. See [this paper on EcoCleanR](https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1002/ecog.08203)
@@ -109,7 +109,7 @@ Science isn't just for scientists! But, with such a sea of options for dissemina
 
 ### Workshop: Making your science matter: a guide to policy-relevant marine science for early career researchers 
 
-**Monday March 15th, 2pm - 4pm**
+**Monday March 15th, 12pm - 2pm**
 
 
 Many early career scientists want their research to make a difference in protecting the ocean, but don’t understand the policy landscape and process. This crash course will empower students to design and perform policy-relevant research, and get their research into the hands of decisionmakers. You’ll leave with practical and actionable advice and ways to learn more. 

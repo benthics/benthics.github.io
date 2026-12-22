@@ -75,15 +75,13 @@ title = "Benthic Ecology Meeting"
      name = "Sponsorship"
      url = "/meeting-2027/sponsorship/"
      parent = "meeting2027"
-     weight = 2
+     weight = 3
 
    [[menu.main]]
      name = "Workshops & More"
      url = "/meeting-2027/workshops/"
      parent = "meeting2027"
-     weight = 2
-
-
+     weight = 3
 
    [[menu.main]]
      name = "Travel & Accommodations"

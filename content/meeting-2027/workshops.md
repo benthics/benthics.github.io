@@ -119,7 +119,7 @@ Many early career scientists want their research to make a difference in protect
 
 ---
 
-### Workshop: MicroCT Morphological Analysis for Aquatic Organisms
+### Workshop: Seeing Beneath the Surface: A 3D Visualization Workshop in Aquatic Morphology
 
 **Monday March 15th, 1pm - 4pm**
 
